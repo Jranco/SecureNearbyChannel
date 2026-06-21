@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+
+# Xcode / SwiftPM user-specific data
+xcuserdata/
+*.xcuserstate
+DerivedData/
