@@ -1,0 +1,296 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA00000000000000000000200 /* SecureNearbyChannelDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000100 /* SecureNearbyChannelDemoApp.swift */; };
+		AA00000000000000000000201 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000101 /* RootView.swift */; };
+		AA00000000000000000000202 /* PeripheralDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000102 /* PeripheralDemoView.swift */; };
+		AA00000000000000000000203 /* CentralDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000103 /* CentralDemoView.swift */; };
+		AA00000000000000000000204 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000104 /* QRScannerView.swift */; };
+		AA00000000000000000000205 /* ResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000105 /* ResultCard.swift */; };
+		AA00000000000000000000206 /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000106 /* Support.swift */; };
+		AA0000000000000000000001D /* SecureNearbyChannel in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000001C /* SecureNearbyChannel */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA00000000000000000000011 /* SecureNearbyChannelDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecureNearbyChannelDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000000100 /* SecureNearbyChannelDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureNearbyChannelDemoApp.swift; sourceTree = "<group>"; };
+		AA00000000000000000000101 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000102 /* PeripheralDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeripheralDemoView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000103 /* CentralDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CentralDemoView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000104 /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000105 /* ResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultCard.swift; sourceTree = "<group>"; };
+		AA00000000000000000000106 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA00000000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000001D /* SecureNearbyChannel in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA00000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000004 /* SecureNearbyChannelDemo */,
+				AA00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000011 /* SecureNearbyChannelDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000004 /* SecureNearbyChannelDemo */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000100 /* SecureNearbyChannelDemoApp.swift */,
+				AA00000000000000000000101 /* RootView.swift */,
+				AA00000000000000000000102 /* PeripheralDemoView.swift */,
+				AA00000000000000000000103 /* CentralDemoView.swift */,
+				AA00000000000000000000104 /* QRScannerView.swift */,
+				AA00000000000000000000105 /* ResultCard.swift */,
+				AA00000000000000000000106 /* Support.swift */,
+			);
+			path = SecureNearbyChannelDemo;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA00000000000000000000010 /* SecureNearbyChannelDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA00000000000000000000016 /* Build configuration list for PBXNativeTarget "SecureNearbyChannelDemo" */;
+			buildPhases = (
+				AA00000000000000000000012 /* Sources */,
+				AA00000000000000000000013 /* Frameworks */,
+				AA00000000000000000000014 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SecureNearbyChannelDemo;
+			packageProductDependencies = (
+				AA0000000000000000000001C /* SecureNearbyChannel */,
+			);
+			productName = SecureNearbyChannelDemo;
+			productReference = AA00000000000000000000011 /* SecureNearbyChannelDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA00000000000000000000010 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA00000000000000000000015 /* Build configuration list for PBXProject "SecureNearbyChannelDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA00000000000000000000002;
+			packageReferences = (
+				AA0000000000000000000001B /* XCLocalSwiftPackageReference "SecureNearbyChannel" */,
+			);
+			productRefGroup = AA00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA00000000000000000000010 /* SecureNearbyChannelDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA00000000000000000000014 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA00000000000000000000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA00000000000000000000200 /* SecureNearbyChannelDemoApp.swift in Sources */,
+				AA00000000000000000000201 /* RootView.swift in Sources */,
+				AA00000000000000000000202 /* PeripheralDemoView.swift in Sources */,
+				AA00000000000000000000203 /* CentralDemoView.swift in Sources */,
+				AA00000000000000000000204 /* QRScannerView.swift in Sources */,
+				AA00000000000000000000205 /* ResultCard.swift in Sources */,
+				AA00000000000000000000206 /* Support.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA00000000000000000000017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA00000000000000000000018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		AA00000000000000000000019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This demo uses Bluetooth to establish a secure channel with a nearby device.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This demo uses the camera to scan the pairing QR code.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jranco.SecureNearbyChannelDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000001A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This demo uses Bluetooth to establish a secure channel with a nearby device.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "This demo uses the camera to scan the pairing QR code.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jranco.SecureNearbyChannelDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA00000000000000000000015 /* Build configuration list for PBXProject "SecureNearbyChannelDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA00000000000000000000017 /* Debug */,
+				AA00000000000000000000018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA00000000000000000000016 /* Build configuration list for PBXNativeTarget "SecureNearbyChannelDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA00000000000000000000019 /* Debug */,
+				AA0000000000000000000001A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AA0000000000000000000001B /* XCLocalSwiftPackageReference "SecureNearbyChannel" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA0000000000000000000001C /* SecureNearbyChannel */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SecureNearbyChannel;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA00000000000000000000001 /* Project object */;
+}
